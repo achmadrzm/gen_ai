@@ -1,0 +1,9 @@
+ipykernel
+matplotlib
+numpy
+pandas<3.0.0
+pillow
+scikit-learn
+scipy
+seaborn
+tqdm
