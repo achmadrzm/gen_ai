@@ -1,9 +1,4 @@
-# PROJECT TEMPLATE
-
----
-
-## Dataset
---link--
+# GENERATIVE AI
 
 ---
 
@@ -23,11 +18,11 @@
 
 ### 1. Clone repository
 ```bash
-git clone https://github.com/achmadrzm/project_template.git
+git clone https://github.com/achmadrzm/gen_ai.git
 ```
 
 ```bash
-cd project_template
+cd gen_ai
 ```
 
 ### 2. Create virtual environment
